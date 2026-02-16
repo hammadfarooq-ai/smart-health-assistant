@@ -1,0 +1,64 @@
+symptom_text,condition,triage_level,specialist
+fever headache body aches,Flu,self_care,General Practitioner
+fever cough sore throat,Flu,self_care,General Practitioner
+runny nose sneezing congestion,Common Cold,self_care,General Practitioner
+sore throat difficulty swallowing,Strep Throat,see_gp,General Practitioner
+fever high temperature,Fever,self_care,General Practitioner
+headache pressure behind eyes,Headache,self_care,General Practitioner
+stomach pain nausea vomiting,Gastroenteritis,self_care,General Practitioner
+diarrhea stomach cramps,Gastroenteritis,self_care,General Practitioner
+chest pain shortness of breath,Cardiac or Respiratory,urgent_care,Cardiologist or ER
+sharp chest pain breathing,Possible Pneumonia,urgent_care,Emergency
+wheezing shortness of breath,Asthma,see_gp,Pulmonologist
+persistent cough blood,Cough with Hemoptysis,urgent_care,Emergency
+ear pain fever,Ear Infection,see_gp,ENT
+ear pain discharge,Ear Infection,see_gp,ENT
+red eyes itching discharge,Conjunctivitis,self_care,Optometrist
+blurred vision headache,Migraine or Vision,see_gp,Neurologist or Ophthalmologist
+severe headache sudden,Meningitis or Stroke,urgent_care,Emergency
+joint pain swelling stiffness,Arthritis,see_gp,Rheumatologist
+back pain lower,Lower Back Pain,self_care,General Practitioner
+skin rash itching,Allergic Reaction or Rash,self_care,Dermatologist
+hives swelling face,Anaphylaxis risk,urgent_care,Emergency
+burning urination frequency,UTI,see_gp,Urologist
+painful urination blood,UTI or Kidney,see_gp,Urologist
+fatigue weakness dizziness,Anemia or Fatigue,see_gp,General Practitioner
+dizziness spinning vertigo,Vertigo,see_gp,ENT or Neurologist
+numbness tingling hands feet,Neuropathy,see_gp,Neurologist
+fever rash child,Fever and Rash,see_gp,Pediatrician
+fever under 5 years pediatric,Fever Pediatric,see_gp,Pediatrician
+abdominal pain right side,Appendicitis risk,urgent_care,Emergency
+severe abdominal pain,Surgical Abdomen,urgent_care,Emergency
+head injury confusion,Head Injury,urgent_care,Emergency
+cut bleeding deep,Wound Care,urgent_care,Emergency
+allergy sneezing itchy eyes,Allergic Rhinitis,self_care,Allergist
+heartburn acid reflux,GERD,self_care,Gastroenterologist
+constipation bloating,Constipation,self_care,General Practitioner
+insomnia difficulty sleeping,Insomnia,self_care,General Practitioner
+anxiety worry panic,Anxiety,see_gp,Psychiatrist or Psychologist
+low mood sadness depression,Mood Disorder,see_gp,Psychiatrist
+throat pain hoarse voice,Laryngitis,self_care,ENT
+tooth pain swelling,Dental,see_gp,Dentist
+knee pain swelling,Knee Injury,see_gp,Orthopedist
+ankle pain swelling,Sprain,self_care,General Practitioner
+sore muscles after exercise,Muscle Soreness,self_care,General Practitioner
+fever cough shortness of breath,Respiratory Infection,see_gp,Pulmonologist
+high fever chills rigors,Sepsis risk,urgent_care,Emergency
+confusion fever elderly,Sepsis or Delirium,urgent_care,Emergency
+pregnancy pain bleeding,Pregnancy Complication,urgent_care,OB-GYN
+chest tightness anxiety,Chest Pain Anxiety,see_gp,General Practitioner
+itchy skin dry patches,Eczema,self_care,Dermatologist
+sore throat fever rash,Scarlet Fever,see_gp,General Practitioner
+headache neck stiffness,Meningitis,urgent_care,Emergency
+vomiting blood,GI Bleed,urgent_care,Emergency
+black stools,GI Bleed,urgent_care,Emergency
+difficulty breathing swelling tongue,Anaphylaxis,urgent_care,Emergency
+suicidal thoughts,Mental Health Crisis,urgent_care,Emergency
+pain when breathing,Pleurisy or PE,urgent_care,Emergency
+calf pain swelling leg,DVT risk,urgent_care,Emergency
+sudden weakness one side,Stroke,urgent_care,Emergency
+severe headache worst life,SAH or Migraine,urgent_care,Emergency
+eye pain redness vision loss,Eye Emergency,urgent_care,Ophthalmologist
+burn injury,Burn,urgent_care,Emergency
+child not drinking lethargic,Dehydration Child,urgent_care,Pediatrician
+newborn fever,Fever Newborn,urgent_care,Pediatrician

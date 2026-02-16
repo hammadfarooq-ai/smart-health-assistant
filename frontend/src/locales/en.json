@@ -1,0 +1,71 @@
+{
+  "appName": "Smart Health Assistant",
+  "disclaimer": "This assistant offers preliminary guidance only and is not a medical diagnosis. Consult qualified healthcare professionals for clinical decisions.",
+  "nav": {
+    "home": "Home",
+    "history": "History",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "admin": "Admin"
+  },
+  "home": {
+    "title": "Describe your symptoms",
+    "placeholder": "e.g. fever, headache, cough for 3 days...",
+    "optionalMeta": "Optional: age, sex, duration (days), severity (1-5), risk flags",
+    "submit": "Analyze",
+    "voiceRecord": "Record voice (8-15 sec)",
+    "voiceStop": "Stop",
+    "age": "Age",
+    "sex": "Sex",
+    "duration": "Duration (days)",
+    "severity": "Severity (1-5)",
+    "riskFlags": "Risk flags (e.g. pregnancy)"
+  },
+  "result": {
+    "likelyConditions": "Likely conditions",
+    "triage": "Triage",
+    "specialist": "Recommended specialist",
+    "guidance": "Next steps",
+    "redFlags": "Red flags",
+    "explainability": "Why this result?",
+    "rationale": "Rationale",
+    "contributingSymptoms": "Contributing symptoms",
+    "self_care": "Self-care",
+    "see_gp": "See a GP",
+    "urgent_care": "Urgent care"
+  },
+  "history": {
+    "title": "Your history",
+    "empty": "No history yet. Submit symptoms to see them here.",
+    "exportPdf": "Export PDF",
+    "delete": "Delete"
+  },
+  "auth": {
+    "email": "Email",
+    "password": "Password",
+    "loginTitle": "Log in",
+    "registerTitle": "Create account"
+  },
+  "feedback": {
+    "title": "Was this helpful?",
+    "submit": "Send feedback"
+  },
+  "errors": {
+    "minLength": "Please provide more details (at least 5 characters).",
+    "pii": "Do not include personal information.",
+    "emergency": "If you or someone you know is in crisis, please reach out: 988 (US), IASP Crisis Centres internationally."
+  },
+  "footer": {
+    "terms": "Terms of Use",
+    "privacy": "Privacy Policy"
+  },
+  "terms": {
+    "title": "Terms of Use",
+    "intro": "By using this Smart Health Assistant you agree to the following. This service provides preliminary health guidance only and is not a substitute for professional medical advice, diagnosis, or treatment. Always seek the advice of a qualified healthcare provider with any questions."
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "intro": "We do not store raw audio. We may store anonymized symptom descriptions and outcomes for registered users (history). User IDs are hashed. We do not sell your data. See our disclaimer on every page regarding medical use."
+  }
+}

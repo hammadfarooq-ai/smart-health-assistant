@@ -1,0 +1,38 @@
+canonical_symptom,synonym,locale
+fever,temperature,en
+fever,high temp,en
+fever,pyrexia,en
+headache,head pain,en
+headache,cephalgia,en
+headache,migraine,en
+cough,coughing,en
+cough,dry cough,en
+sore throat,throat pain,en
+sore throat,pharyngitis,en
+stomach pain,abdominal pain,en
+stomach pain,tummy ache,en
+stomach pain,belly pain,en
+nausea,feeling sick,en
+nausea,nauseous,en
+vomiting,vomit,en
+vomiting,throwing up,en
+diarrhea,loose stools,en
+diarrhea,the runs,en
+chest pain,chest discomfort,en
+shortness of breath,breathlessness,en
+shortness of breath,difficulty breathing,en
+dizziness,lightheaded,en
+dizziness,vertigo,en
+fatigue,tiredness,en
+fatigue,weakness,en
+rash,skin rash,en
+rash,itching skin,en
+ear pain,earache,en
+ear pain,otalgia,en
+runny nose,nasal discharge,en
+runny nose,rhinorrhea,en
+congestion,stuffy nose,en
+congestion,blocked nose,en
+sneezing,sneezes,en
+body aches,myalgia,en
+body aches,muscle pain,en
